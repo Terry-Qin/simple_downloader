@@ -1,0 +1,4 @@
+aiohttp>=3.8.0
+certifi>=2023.7.22
+tqdm>=4.65.0
+pyinstaller>=6.0.0 
